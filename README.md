@@ -1,2 +1,2 @@
 # prova_bot
-a basic bot that can share images and send texts with commands
+Un bot che può mandare immagini, messaggi, leggere e scrivere i file con comandi
